@@ -1,0 +1,257 @@
+{
+  "observations": [
+    {
+      "reference": 5,
+      "arrival": 6,
+      "device": "paddle",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "drive",
+      "tick": 7,
+      "values": [
+        7,
+        45,
+        0,
+        0,
+        1,
+        21
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 14,
+      "arrival": 16,
+      "device": "paddle",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "drive",
+      "tick": 16,
+      "values": [
+        7,
+        45,
+        4,
+        1,
+        0,
+        22
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 19,
+      "arrival": 20,
+      "device": "height-old",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "water",
+      "tick": 3,
+      "values": [
+        1,
+        251,
+        4,
+        10,
+        12,
+        10,
+        5
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 24,
+      "arrival": 25,
+      "device": "camera",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "crop",
+      "tick": 35,
+      "values": [
+        1,
+        25,
+        46,
+        4,
+        21,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 28,
+      "arrival": 29,
+      "device": "height-new",
+      "boot": 1,
+      "sequence": 1,
+      "channel": "water",
+      "tick": 21,
+      "values": [
+        2,
+        43,
+        12,
+        14,
+        13,
+        3,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 39,
+      "arrival": 39,
+      "device": "paddle",
+      "boot": 1,
+      "sequence": 3,
+      "channel": "drive",
+      "tick": 41,
+      "values": [
+        7,
+        45,
+        0,
+        0,
+        1,
+        23
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 44,
+      "arrival": 46,
+      "device": "height-old",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "water",
+      "tick": 28,
+      "values": [
+        1,
+        0,
+        2,
+        9,
+        5,
+        3,
+        5
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 56,
+      "arrival": 58,
+      "device": "camera",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "crop",
+      "tick": 67,
+      "values": [
+        2,
+        120,
+        141,
+        40,
+        56,
+        3
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 68,
+      "arrival": 70,
+      "device": "height-new",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "water",
+      "tick": 61,
+      "values": [
+        2,
+        42,
+        11,
+        12,
+        12,
+        3,
+        1
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 83,
+      "arrival": 84,
+      "device": "paddle",
+      "boot": 1,
+      "sequence": 4,
+      "channel": "drive",
+      "tick": 85,
+      "values": [
+        8,
+        42,
+        1,
+        1,
+        0,
+        24
+      ],
+      "gateway": "primary"
+    },
+    {
+      "reference": 14,
+      "arrival": 93,
+      "device": "paddle",
+      "boot": 1,
+      "sequence": 2,
+      "channel": "drive",
+      "tick": 16,
+      "values": [
+        7,
+        45,
+        4,
+        1,
+        0,
+        22
+      ],
+      "gateway": "aux"
+    }
+  ],
+  "requests": [
+    {
+      "id": "class-1",
+      "at": 9,
+      "pair": [
+        "A",
+        "B"
+      ],
+      "wave": "trial-7",
+      "firstWindow": [
+        12,
+        37
+      ],
+      "acceptedCrops": [
+        1
+      ],
+      "latest": 79
+    },
+    {
+      "id": "class-2",
+      "at": 40,
+      "pair": [
+        "A",
+        "C"
+      ],
+      "wave": "trial-7",
+      "acceptedCrops": [
+        1,
+        2
+      ],
+      "latest": 96
+    },
+    {
+      "id": "reposition",
+      "at": 47,
+      "from": "B",
+      "to": "C",
+      "position": 47,
+      "earliest": 51
+    },
+    {
+      "id": "repeat",
+      "at": 78,
+      "pair": [
+        "B",
+        "C"
+      ],
+      "wave": "trial-7",
+      "latest": 112
+    }
+  ]
+}

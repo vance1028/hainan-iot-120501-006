@@ -1,0 +1,13 @@
+{
+  "name": "wave-flume-dual-window",
+  "version": "0.1.0",
+  "engines": {
+    "node": "22.14.0"
+  },
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "device": "node bench/device.mjs",
+    "test": "node --test"
+  }
+}

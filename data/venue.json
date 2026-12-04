@@ -1,0 +1,151 @@
+{
+  "venue": {
+    "models": {
+      "A": {
+        "position": 22,
+        "damping": 0.3
+      },
+      "B": {
+        "position": 47,
+        "damping": 0.2
+      },
+      "C": {
+        "position": 47,
+        "damping": 0.7
+      }
+    },
+    "units": "厘米、秒",
+    "waveBands": {
+      "trial-7": {
+        "period": [
+          4,
+          5
+        ],
+        "phaseTolerance": 0.3,
+        "height": [
+          9,
+          14
+        ]
+      }
+    },
+    "sampleBounds": {
+      "up": [
+        4,
+        21
+      ],
+      "down": [
+        40,
+        56
+      ]
+    },
+    "windows": [
+      [
+        12,
+        37
+      ],
+      [
+        52,
+        73
+      ],
+      [
+        80,
+        112
+      ]
+    ],
+    "reflection": {
+      "B": [
+        8,
+        19
+      ],
+      "C": [
+        4,
+        9
+      ]
+    },
+    "counterModulus": 256
+  },
+  "devices": [
+    {
+      "id": "height-old",
+      "wire": "udp",
+      "channel": "water",
+      "width": 7,
+      "writable": false,
+      "fields": "测点, 缓冲首号, 计数, 实际样值一, 样值二, 样值三, 采样周期十分秒",
+      "idle": [
+        1,
+        251,
+        4,
+        10,
+        12,
+        10,
+        5
+      ],
+      "clock": {
+        "offset": 65520,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "height-new",
+      "wire": "http",
+      "channel": "water",
+      "width": 7,
+      "writable": false,
+      "fields": "测点, 测深, 样值一, 样值二, 样值三, 有效个数, 量程标",
+      "idle": [
+        2,
+        43,
+        12,
+        14,
+        13,
+        3,
+        1
+      ],
+      "clock": {
+        "offset": 65529,
+        "errorSeconds": 3
+      }
+    },
+    {
+      "id": "paddle",
+      "wire": "http",
+      "channel": "drive",
+      "width": 6,
+      "writable": true,
+      "fields": "轮号, 设定周期十分秒, 位置, 实际运动位, 回位点, 位置流水",
+      "idle": [
+        7,
+        45,
+        0,
+        0,
+        1,
+        21
+      ],
+      "clock": {
+        "offset": 2,
+        "errorSeconds": 2
+      }
+    },
+    {
+      "id": "camera",
+      "wire": "http",
+      "channel": "crop",
+      "width": 6,
+      "writable": true,
+      "fields": "通道, 起始帧, 末帧, 可见面起, 可见面止, 板识别号",
+      "idle": [
+        1,
+        25,
+        46,
+        4,
+        21,
+        1
+      ],
+      "clock": {
+        "offset": 11,
+        "errorSeconds": 3
+      }
+    }
+  ]
+}
