@@ -1,0 +1,8 @@
+{
+  "gaugeRange": 15,
+  "noiseFloor": 2,
+  "quietHoldSeconds": 4,
+  "waveSpeed": 25,
+  "minPairWindow": 4,
+  "paddleHomeLag": 1
+}

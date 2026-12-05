@@ -8,6 +8,7 @@
   "type": "module",
   "scripts": {
     "device": "node bench/device.mjs",
+    "office": "node src/index.mjs",
     "test": "node --test"
   }
 }
